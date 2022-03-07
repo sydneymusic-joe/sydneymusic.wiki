@@ -18,8 +18,9 @@ Cons:
 Does this make sense?
 
 Design considerations:
-* A headless CMS? Regenerate pages or site on publish?
+* A headless CMS? Regenerate pages or site on publish via CI/CD?
 * Lambda functions for any intelligence we need?
+* Code commit also triggers site rebuild?
 * ... ?
 
 ## The stack
